@@ -182,13 +182,13 @@
 
   .color-palette-bar:not([hidden]) {
     --swatch-size: max(44px, 3rem);
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(var(--swatch-columns, auto-fit), var(--swatch-size));
     justify-content: space-between;
-    gap: 6px var(--column-gap, 6px);
+    gap: 6px;
   }
 
   .color-palette-bar .color-palette-segment {
-    flex: 0 0 var(--swatch-size);
     height: var(--swatch-size);
     display: grid;
     place-items: center;

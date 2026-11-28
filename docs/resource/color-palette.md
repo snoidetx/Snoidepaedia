@@ -2,15 +2,16 @@
 layout: default
 title: Color Palette
 parent: Resource
+banner_image: /assets/images/color-palette-banner.png
 ---
 
-# Color Palette
-{: .fs-9 }
-
-*@snoidetx*'s hues.
-{: .fs-6 .fw-300 }
-
----
+<section class="banner banner-palette">
+  <img src="{{ page.banner_image | relative_url }}" alt="">
+  <div class="banner-content">
+    <h1 id="color-palette" class="fs-9 mt-0">{{ page.title }}</h1>
+    <p class="fs-6 fw-300"><em>@snoidetx</em>'s hues.</p>
+  </div>
+</section>
 
 Below shows my personal color palette. Click on each color to view its detail.
 

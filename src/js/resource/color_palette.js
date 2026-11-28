@@ -172,8 +172,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const capacity = Math.max(1, Math.floor((width + minGap) / (size + minGap)));
       const rows = Math.ceil(segments.length / capacity);
       const columns = Math.ceil(segments.length / rows);
-      const gap = columns > 1 ? (width - columns * size) / (columns - 1) : minGap;
-      bar.style.setProperty("--column-gap", `${Math.floor(gap)}px`);
+      bar.style.setProperty("--swatch-columns", columns);
     }).observe(bar);
 
     copyButton.addEventListener("click", async () => {
