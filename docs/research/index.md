@@ -53,7 +53,7 @@ I am currently a Ph.D. in Computer Science student at {% include html/entity.htm
 <p class="addition-highlight"><strong><span class="spotlight-mark">✪</span> Oral Paper (top 0.70%)</strong></p>
 
 <p class="addition">R.H.L. Sim&dagger;, J. Fan&dagger;, <strong>X. Tian</strong>, X. Xu, P. Jaillet, B.K.H. Low · 2026 · The 43rd International Conference on Machine Learning (<strong>ICML-26</strong>)</p>
-[Publisher](https://openreview.net/forum?id=YgzbofmRr6){: .btn-small-1} <span class='btn-small-filler'></span> [ArXiv](https://arxiv.org/abs/2605.11889){: .btn-small-2}
+[Publisher](https://openreview.net/forum?id=YgzbofmRr6){: .btn-small-1} <span class='btn-small-filler'></span> [ArXiv](https://arxiv.org/abs/2605.11889){: .btn-small-2} <span class='btn-small-filler'></span> [Video](https://icml.cc/virtual/2026/oral/71101){: .btn-small-3} <span class='btn-small-filler'></span> [Gallery](./dvf){: .btn-small-4}
 
 **INO-SGD: Addressing Utility Imbalance under Individualized Differential Privacy**
 <p class="addition"><strong>X. Tian</strong>, J. Fan, R.H.L. Sim, B.K.H. Low · 2026 · The 14th International Conference on Learning Representations (<strong>ICLR-26</strong>)</p>
@@ -131,7 +131,7 @@ I am currently a Ph.D. in Computer Science student at {% include html/entity.htm
 
 ---
 
-#### References
+#### Notes
 [1] During the first six months of my Ph.D., I was also supervised by [Dr. Chuan-Sheng Foo](https://www.a-star.edu.sg/cfar/about-cfar/our-team/dr-foo-chuan-sheng).
 
 <script>{% include js/research/adjust_publication_addition.js %}</script>

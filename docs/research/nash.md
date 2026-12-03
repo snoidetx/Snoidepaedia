@@ -39,10 +39,16 @@ Data selection studies the problem of identifying high-quality subsets of traini
 ## Cite
 
 ```
-@inproceedings{tian2026is,
+@inproceedings{pmlr-v306-tian26c,
   title={Is {D}ata {S}hapley Not Better than Random in Data Selection? Ask {NASH}},
   author={Tian, Xiao and Fan, Jue and Sim, Rachael Hwee Ling and Wang, Zixuan and Chen, Nancy F. and Low, Bryan Kian Hsiang},
   booktitle={Proc. ICML},
-  year={2026}
+  pages={120806--120837},
+  year={2026},
+  editor={Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  volume={306},
+  series={Proceedings of Machine Learning Research},
+  month={06--11 Jul},
+  publisher={PMLR}
 }
 ```

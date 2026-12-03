@@ -1,5 +1,14 @@
 [
   {
+    "date": "12/2026",
+    "markdown": "I attended **NeurIPS-26** at Sydney, Australia."
+  },
+  {
+    "date": "10/2026",
+    "emoji": "🧩",
+    "markdown": "Our team *Memory* won the **1st place** in the **Susquehanna Singapore PhD Brainteaser Battle**."
+  },
+  {
     "date": "09/2026",
     "emoji": "🎉",
     "markdown": "Our paper *EDITORS Know Your Style! Editing LoRA Subspaces for Stylistic Attribution and Imitation* was accepted to **NeurIPS-26**."

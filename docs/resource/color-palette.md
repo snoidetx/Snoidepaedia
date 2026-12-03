@@ -36,4 +36,10 @@ Below shows my personal color palette. Click on each color to view its detail.
   <noscript><p>Enable JavaScript to view the color palette.</p></noscript>
 </div>
 
+## Acknowledgments
+
+My color palette is adapted from [the study of Masataka Okabe and Kei Ito](https://jfly.uni-koeln.de/color/). It is colorblind-friendly, so everyone can appreciate its beauty! It is thus also suitable to be used in academic papers.
+
+<p class="fw-500">😁 Fun fact: This page’s banner image is made up of these colors.</p>
+
 <script>{% include js/resource/color_palette.js %}</script>
